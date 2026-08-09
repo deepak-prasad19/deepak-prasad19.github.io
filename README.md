@@ -12,11 +12,11 @@ https://deepak-prasad19.github.io/
 
 MSc Computer Science student in Germany with experience in:
 
-- QA Automation
-- Selenium WebDriver
+- Software Testing (Manual & Functional)
+- Backend Validation & SQL
 - API Testing
-- Jenkins CI/CD
-- Backend Validation
+- CI/CD Exposure (Jenkins)
+- Selenium WebDriver & Cucumber (hands-on exposure)
 - GCP Debugging
 
 ---
