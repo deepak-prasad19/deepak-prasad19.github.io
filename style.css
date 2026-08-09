@@ -211,44 +211,6 @@ button:hover {
 }
 
 /* =========================
-   CONTACT FORM
-========================= */
-
-.contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-.contact-form input,
-.contact-form textarea {
-    padding: 15px;
-    border-radius: 8px;
-    border: none;
-    background: #334155;
-    color: white;
-    font-size: 1rem;
-    resize: vertical;
-}
-
-.contact-form textarea {
-    min-height: 150px;
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-    outline: 2px solid #2563eb;
-}
-
-/* =========================
-   CONTACT DETAILS
-========================= */
-
-.contact-details p {
-    margin-bottom: 10px;
-}
-
-/* =========================
    FOOTER
 ========================= */
 
@@ -292,14 +254,6 @@ body.light-mode .card {
 body.light-mode footer {
     color: #374151;
     border-top: 1px solid #d1d5db;
-}
-
-/* Form Fields */
-body.light-mode .contact-form input,
-body.light-mode .contact-form textarea {
-    background: white;
-    color: #111827;
-    border: 1px solid #d1d5db;
 }
 
 /* Progress Bar */
